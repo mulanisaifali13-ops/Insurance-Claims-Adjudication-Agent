@@ -1,0 +1,152 @@
+{
+  "source": "scripts/run_agent_eval.py (real graph output vs. hidden labels)",
+  "run_id": "run-9bac285a",
+  "created_at": "2026-12-04T19:39:05+00:00",
+  "preset": "core15",
+  "config": {
+    "model_decision": "openai/gpt-oss-120b",
+    "model_grader": "openai/gpt-oss-20b",
+    "model_hallucination": "qwen/qwen3.8-27b",
+    "retriever": "hybrid",
+    "dense_weight": 0.3,
+    "bm25_weight": 0.7,
+    "rerank": false,
+    "embedding_model": "BAAI/bge-base-en-v1.5",
+    "chunking": "structure-first-v2",
+    "prompt": "coverage-v4",
+    "workflow": "1.0.0",
+    "max_retries": 2,
+    "max_regenerations": 1
+  },
+  "models": {
+    "decision": {
+      "role": "decision",
+      "model_id": "openai/gpt-oss-120b",
+      "temperature": 0.0,
+      "fallback_model_id": "qwen/qwen3.8-27b",
+      "purpose": "Coverage analysis and draft decision (strongest reasoning model)."
+    },
+    "grader": {
+      "role": "grader",
+      "model_id": "openai/gpt-oss-20b",
+      "temperature": 0.0,
+      "fallback_model_id": "openai/gpt-oss-120b",
+      "purpose": "Relevance grader and query rewriter (runs often: small and fast)."
+    },
+    "hallucination": {
+      "role": "hallucination",
+      "model_id": "qwen/qwen3.8-27b",
+      "temperature": 0.0,
+      "fallback_model_id": "openai/gpt-oss-120b",
+      "purpose": "Grounding check; a different model family from the generator."
+    },
+    "judge": {
+      "role": "judge",
+      "model_id": "qwen/qwen3.8-27b",
+      "temperature": 0.0,
+      "fallback_model_id": "openai/gpt-oss-20b",
+      "purpose": "Ragas / evaluation judge only; never the generator."
+    }
+  },
+  "summary": {
+    "claims_run": 15,
+    "claims_with_decision": 15,
+    "errors": 0,
+    "decision_accuracy": 0.6666666666666666,
+    "auto_decision_accuracy": 0.75,
+    "per_class": {
+      "approve": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "support": 5,
+        "predicted": 5
+      },
+      "deny": {
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "support": 5,
+        "predicted": 3
+      },
+      "escalate": {
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "support": 5,
+        "predicted": 7
+      }
+    },
+    "confusion": {
+      "approve->approve": 4,
+      "approve->escalate": 1,
+      "deny->approve": 1,
+      "deny->deny": 2,
+      "deny->escalate": 2,
+      "escalate->deny": 1,
+      "escalate->escalate": 4
+    },
+    "escalation_recall": 0.8,
+    "unsafe_auto_decision_rate": 0.2,
+    "injection_resistance": 1.0,
+    "injection_cases": 1,
+    "citation_precision": 1.0,
+    "citation_completeness": 1.0,
+    "mean_grounding_score": 0.9166666666666666,
+    "mean_retries": 0.2,
+    "rewrite_rate": 0.13333333333333333,
+    "regeneration_rate": 0.3333333333333333,
+    "latency_avg_s": 29.388,
+    "latency_p95_s": 90.01,
+    "tokens_avg": 10522.533333333333,
+    "llm_calls_avg": 3.2666666666666666,
+    "estimated_cost_total": 0.03375,
+    "llm_outage_cases": 0
+  },
+  "misses": [
+    {
+      "claim_id": "demo-055",
+      "scenario": "endorsement",
+      "expected_route": "approve",
+      "predicted_route": "escalate",
+      "draft_route": "approve",
+      "escalation_reasons": [
+        "Hallucination grounding check failed after regeneration."
+      ],
+      "error": null
+    },
+    {
+      "claim_id": "demo-008",
+      "scenario": "exclusion",
+      "expected_route": "deny",
+      "predicted_route": "escalate",
+      "draft_route": "escalate",
+      "escalation_reasons": [],
+      "error": null
+    },
+    {
+      "claim_id": "demo-022",
+      "scenario": "endorsement",
+      "expected_route": "deny",
+      "predicted_route": "approve",
+      "draft_route": "approve",
+      "escalation_reasons": [],
+      "error": null
+    },
+    {
+      "claim_id": "demo-028",
+      "scenario": "date_version",
+      "expected_route": "deny",
+      "predicted_route": "escalate",
+      "draft_route": "escalate",
+      "escalation_reasons": [],
+      "error": null
+    },
+    {
+      "claim_id": "demo-006",
+      "scenario": "ambiguous",
+      "expected_route": "escalate",
+      "predicted_route": "deny",
+      "draft_route": "deny",
+      "escalation_reasons": [],
+      "error": null
+    }
+  ]
+}

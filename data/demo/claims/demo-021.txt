@@ -1,0 +1,8 @@
+claim_id: demo-021
+policy_id: TX-PAP-003
+state: TX
+claim_type: collision
+loss_date: 2026-02-19
+description: The policy does not show a collision deductible.
+claimed_amount: 3300
+scenario: missing_evidence

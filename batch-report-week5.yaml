@@ -1,0 +1,53 @@
+batch_id: "WEEK5"
+completed_tasks:
+  - "Add local trace event module"
+  - "Add SQLite usage ledger"
+  - "Add custom safety metrics"
+  - "Add Ragas optional runner"
+  - "Add evaluation script"
+  - "Add CI evaluation workflow"
+blocked_tasks:
+  - task_id: "Live Ragas metrics"
+    reason: "Ragas/scikit-network dependency lacks Python 3.14 wheel support and requires C++ Build Tools"
+    required_task_ids: ["Python-compatible Ragas environment"]
+files_changed:
+  WEEK5:
+    - file: "app/observability/tracing.py"
+      change_type: "created"
+      description: "Vendor-optional trace span module"
+    - file: "app/usage/ledger.py"
+      change_type: "created"
+      description: "SQLite usage ledger"
+    - file: "app/evaluation/safety.py"
+      change_type: "created"
+      description: "Unsafe decision and injection metrics"
+    - file: "app/evaluation/ragas_runner.py"
+      change_type: "created"
+      description: "Optional guarded Ragas runner"
+    - file: "scripts/evaluate.py"
+      change_type: "created"
+      description: "Week 5 evaluation gate"
+    - file: ".github/workflows/evaluation.yml"
+      change_type: "created"
+      description: "CI unit and safety gate"
+traceability:
+  - requirement: "Observability and safety evaluation"
+    plan_item: "Week 5"
+    task: "WEEK5"
+    files:
+      - "app/observability/tracing.py"
+      - "app/usage/ledger.py"
+      - "scripts/evaluate.py"
+      - ".github/workflows/evaluation.yml"
+    status: "completed"
+protocol_violation: false
+errors: []
+warnings:
+  - "Ragas live metrics are not available on the current Python 3.14 environment."
+test_results:
+  WEEK5:
+    command: "python scripts/evaluate.py && python -m pytest -q"
+    passed: 21
+    failed: 0
+    skipped: 0
+    failures: []

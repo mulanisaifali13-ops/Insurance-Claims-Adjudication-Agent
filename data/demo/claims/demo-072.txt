@@ -1,0 +1,8 @@
+claim_id: demo-072
+policy_id: TX-PAP-003
+state: TX
+claim_type: collision
+loss_date: 2026-03-03
+description: While the insured's car was at a repair shop for service, the shop's loaner car the insured was driving was damaged in a collision.
+claimed_amount: 3600
+scenario: endorsement

@@ -1,0 +1,8 @@
+claim_id: demo-009
+policy_id: TX-PAP-003
+state: TX
+claim_type: collision
+loss_date: 2026-02-07
+description: The claimant intentionally caused the damage.
+claimed_amount: 3300
+scenario: exclusion

@@ -1,0 +1,176 @@
+{
+  "chunking_version": "structure-first-v2",
+  "documents": 28,
+  "chunks": 459,
+  "chunks_by_doc_type": {
+    "regulation": 226,
+    "policy": 145,
+    "endorsement": 59,
+    "notice": 12,
+    "procedure": 17
+  },
+  "chunks_by_state": {
+    "CA": 5,
+    "TX": 425,
+    "FL": 29
+  },
+  "documents_by_type": {
+    "regulation": 5,
+    "policy": 2,
+    "endorsement": 16,
+    "notice": 3,
+    "procedure": 2
+  },
+  "skipped_pages": [
+    {
+      "source": "tx_pap_2022",
+      "page": 1,
+      "reason": "non-English page"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 2,
+      "reason": "non-English page"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 40,
+      "reason": "duplicate of tx_tdi_bill_of_rights"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 41,
+      "reason": "duplicate of tx_tdi_bill_of_rights"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 42,
+      "reason": "duplicate of tx_tdi_bill_of_rights"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 43,
+      "reason": "duplicate of tx_tdi_bill_of_rights"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 44,
+      "reason": "duplicate of tx_tdi_bill_of_rights"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 45,
+      "reason": "duplicate of tx_tdi_bill_of_rights"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 46,
+      "reason": "duplicate of tx_tdi_bill_of_rights"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 47,
+      "reason": "non-English page"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 48,
+      "reason": "non-English page"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 49,
+      "reason": "non-English page"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 50,
+      "reason": "non-English page"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 51,
+      "reason": "non-English page"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 52,
+      "reason": "non-English page"
+    },
+    {
+      "source": "tx_pap_2022",
+      "page": 53,
+      "reason": "non-English page"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 23,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 24,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 25,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 26,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 27,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 28,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 29,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 30,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 31,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 32,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 33,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 34,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 35,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    },
+    {
+      "source": "tx_pap_2023",
+      "page": 36,
+      "reason": "duplicate of tx_tdi_bill_of_rights (English and Spanish)"
+    }
+  ]
+}

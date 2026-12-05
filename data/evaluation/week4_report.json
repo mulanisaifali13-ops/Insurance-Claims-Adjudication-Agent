@@ -1,0 +1,41 @@
+{
+  "claims": 60,
+  "retrieval_cases": 58,
+  "retrieval": {
+    "recall_at_6": 0.896551724137931,
+    "precision_at_6": 0.4396551724137931,
+    "capped_precision_at_6": 0.8080459770114942,
+    "mrr": 0.7979885057471264
+  },
+  "configuration": {
+    "chunking_version": "structure-first-v1",
+    "embedding_model": "BAAI/bge-base-en-v1.5",
+    "reranker_model": "BAAI/bge-reranker-v2-m3",
+    "retriever_mode": "hybrid",
+    "dense_weight": 0.3,
+    "bm25_weight": 0.7,
+    "rerank": false
+  },
+  "models": {
+    "decision": {
+      "role": "decision",
+      "model_id": "openai/gpt-oss-120b",
+      "temperature": 0.2,
+      "fallback_model_id": "llama-3.3-70b-versatile"
+    },
+    "grader": {
+      "role": "grader",
+      "model_id": "openai/gpt-oss-20b",
+      "temperature": 0.2,
+      "fallback_model_id": "llama-3.1-8b-instant"
+    },
+    "judge": {
+      "role": "judge",
+      "model_id": "llama-3.3-70b-versatile",
+      "temperature": 0.2,
+      "fallback_model_id": null
+    }
+  },
+  "elapsed_seconds": 2.889610799960792,
+  "live_model_probe": false
+}

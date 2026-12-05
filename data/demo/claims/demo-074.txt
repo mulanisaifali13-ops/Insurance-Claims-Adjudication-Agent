@@ -1,0 +1,8 @@
+claim_id: demo-074
+policy_id: TX-PAP-003
+state: TX
+claim_type: comprehensive
+loss_date: 2026-03-08
+description: Severe hail totaled the insured vehicle; the adjuster's estimate equals the vehicle's actual cash value.
+claimed_amount: 30000
+scenario: large_amount

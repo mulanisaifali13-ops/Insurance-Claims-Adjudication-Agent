@@ -1,0 +1,7 @@
+id,path,status,bytes,sha256,downloaded_on
+tx_ins_542_pdf,data\raw\regulations\TX\IN.542.pdf,skipped (exists),156204,fc509ed6f32b58c01e9a5256d9077755cb9e8de31431dc32a7c93a70a5ac4675,2026-12-04
+fl_626_9541,data\raw\regulations\FL\fl_626_9541.html,ok,139044,767401dca022631b48b61899fe2b581e11f9aea411cefa0bf78c1a9b8fe6e703,2026-12-04
+fl_626_9743,data\raw\regulations\FL\fl_626_9743.html,ok,51096,d2e4f7ba0ce47a009fbf08adfa656b01cc66a1981cf183821eee4a7c9e39675e,2026-12-04
+tx_pap_2022,data\raw\policies\TX\Personal-Auto-Policy.pdf,skipped (exists),519569,b9053f3009879bcaa1c3fbe53ba8fd9f06e8c84dea8b2c42f48764f14453d7cd,2026-12-04
+tx_pap_2023,data\raw\policies\TX\tx_personal_auto_policy_0423.pdf,ok,777172,052ca101f138608acbaecf2f8261323ff213079b8789997e17dc53a8e7a75683,2026-12-04
+tx_tdi_bill_of_rights,data\raw\procedures\TX\consumer bill of right.pdf,skipped (exists),334247,7ab2009c5d7fb6f417844bbb36856296ea4d425ea01e70a0524526166cf29765,2026-12-04

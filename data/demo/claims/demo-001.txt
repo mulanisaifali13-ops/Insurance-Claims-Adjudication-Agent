@@ -1,0 +1,8 @@
+claim_id: demo-001
+policy_id: TX-PAP-003
+state: TX
+claim_type: collision
+loss_date: 2026-01-15
+description: Another vehicle struck the insured vehicle while it was parked.
+claimed_amount: 3500
+scenario: clear_approval

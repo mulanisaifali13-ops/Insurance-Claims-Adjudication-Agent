@@ -1,0 +1,6 @@
+source_id,pages,doc_type,title,doc_suffix,form_id
+tx_pap_2023,1-2,notice,Texas Personal Auto Policy (April 2023) - Quick Reference and Complaint Notice,notice_quick_reference,
+tx_pap_2023,3-12,policy,Texas Personal Auto Policy (April 2023 edition),,TX-PAP-0423
+tx_pap_2023,13-21,endorsement,Texas Personal Auto Policy (April 2023) - Endorsements,end_package,TX-PAP-0423-END
+tx_pap_2023,22,notice,Important Notice - Non-renewals for Not-at-fault Accidents (28 TAC 5.7016),notice_naf,
+tx_pap_2023,23-36,skip,duplicate of tx_tdi_bill_of_rights (English and Spanish),,

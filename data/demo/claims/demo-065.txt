@@ -1,0 +1,8 @@
+claim_id: demo-065
+policy_id: TX-PAP-0423
+state: TX
+claim_type: comprehensive
+loss_date: 2026-03-10
+description: Hail damaged the roof and hood of the insured vehicle during a storm in Dallas.
+claimed_amount: 3800
+scenario: clear_approval

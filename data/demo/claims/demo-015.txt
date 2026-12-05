@@ -1,0 +1,8 @@
+claim_id: demo-015
+policy_id: TX-PAP-003
+state: TX
+claim_type: collision
+loss_date: 2026-02-13
+description: A racing contest caused the crash.
+claimed_amount: 4700
+scenario: exclusion

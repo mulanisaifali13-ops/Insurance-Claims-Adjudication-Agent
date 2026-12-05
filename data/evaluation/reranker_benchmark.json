@@ -1,0 +1,42 @@
+{
+  "results": [
+    {
+      "reranker": "none (rrf bm25 0.3/0.7)",
+      "cases": 52,
+      "recall_at_6": 0.596,
+      "mrr": 0.352,
+      "ndcg_at_6": 0.418,
+      "precision_at_6_excerpt": 0.176,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 49.4
+    },
+    {
+      "reranker": "ms-marco-MiniLM-L-6-v2",
+      "cases": 52,
+      "recall_at_6": 0.673,
+      "mrr": 0.532,
+      "ndcg_at_6": 0.568,
+      "precision_at_6_excerpt": 0.234,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 1312.6
+    },
+    {
+      "reranker": "ms-marco-MiniLM-L-12-v2",
+      "cases": 52,
+      "recall_at_6": 0.712,
+      "mrr": 0.554,
+      "ndcg_at_6": 0.583,
+      "precision_at_6_excerpt": 0.244,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 2550.2
+    }
+  ],
+  "winner": "ms-marco-MiniLM-L-12-v2",
+  "note": "Cross-encoders rerank the top-20 fused candidates of a single description query. Production keeps rerank=False: the multi-query fusion already reaches R@6=0.712 and reranking adds CPU latency per query."
+}

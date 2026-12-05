@@ -1,0 +1,8 @@
+claim_id: demo-073
+policy_id: TX-PAP-003
+state: TX
+claim_type: liability
+loss_date: 2026-03-05
+description: While driving a loaner car provided by the repair facility servicing the insured's car, the insured rear-ended another car and is legally responsible for its property damage.
+claimed_amount: 4200
+scenario: endorsement

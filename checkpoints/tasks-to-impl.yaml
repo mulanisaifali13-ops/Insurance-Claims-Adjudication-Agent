@@ -1,0 +1,55 @@
+metadata:
+  generated: "2026-11-29"
+  source_tasks: "Final plan Week 4"
+  last_updated: "2026-11-29"
+summary:
+  total_tasks: 5
+  completed_tasks: 5
+  in_progress_tasks: 0
+  pending_tasks: 0
+  completion_percentage: 100.0
+tasks:
+  - task_id: "WEEK4-DATA"
+    description: "Create 60 authored labelled demo claims"
+    status: "completed"
+    implementation:
+      files_changed:
+        - file: "data/demo/claims/claims.json"
+          changes:
+            - change_type: "added"
+              description: "Created 60 claim scenarios"
+    verification:
+      build_passed: true
+      test_results:
+        command: "python -m pytest tests/test_week4.py -q"
+        passed: 3
+        failed: 0
+        skipped: 0
+        failures: []
+  - task_id: "WEEK4-BENCHMARK"
+    description: "Run retrieval benchmark and preserve measured report"
+    status: "completed"
+    implementation:
+      files_changed:
+        - file: "scripts/run_week4_benchmark.py"
+          changes:
+            - change_type: "added"
+              description: "Added retrieval benchmark runner"
+        - file: "data/evaluation/week4_report.json"
+          changes:
+            - change_type: "added"
+              description: "Stored measured baseline"
+    verification:
+      build_passed: true
+      test_results:
+        command: "python scripts/run_week4_benchmark.py --no-rerank"
+        passed: 1
+        failed: 0
+        skipped: 0
+        failures: []
+validation:
+  passed: true
+  errors: []
+  warnings:
+    - "Measured retrieval pilot is below the plan thresholds; no winner lock"
+  blocking_issues: []

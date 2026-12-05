@@ -1,0 +1,46 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# environments / caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# source documents and the locally built index (rebuild with scripts/, or load the demo pack)
+data/raw/*
+data/processed/*
+data/chroma_db/*
+data/bm25/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/chroma_db/.gitkeep
+!data/bm25/.gitkeep
+
+# runtime state
+data/app.sqlite
+data/usage.sqlite
+data/checkpoints/
+data/uploads/
+data/observability/
+
+# keep: data/demo/ (prebuilt demo index + sample claims), data/evaluation/, data/manifests/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Streamlit secrets
+.streamlit/secrets.toml

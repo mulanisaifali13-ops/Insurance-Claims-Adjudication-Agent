@@ -1,0 +1,12 @@
+{
+  "results": [
+    {
+      "scenario": "F",
+      "passed": true,
+      "detail": "future loss date: rejected (Value error, loss_date cannot be in the future); negative amount: rejected (Input should be greater than 0); blank policy id: rejected (Value error, must not be blank)",
+      "seconds": 0.0
+    }
+  ],
+  "passed": 1,
+  "total": 1
+}

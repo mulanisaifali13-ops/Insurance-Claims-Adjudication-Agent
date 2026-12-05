@@ -1,0 +1,8 @@
+claim_id: demo-068
+policy_id: TX-PAP-0423
+state: TX
+claim_type: comprehensive
+loss_date: 2022-06-01
+description: Hail damaged the insured vehicle in Austin.
+claimed_amount: 2900
+scenario: date_version

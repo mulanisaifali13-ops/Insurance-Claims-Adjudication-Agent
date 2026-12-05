@@ -1,0 +1,8 @@
+claim_id: demo-003
+policy_id: TX-PAP-003
+state: TX
+claim_type: comprehensive
+loss_date: 2026-02-01
+description: Hail damaged the insured vehicle.
+claimed_amount: 4200
+scenario: clear_approval

@@ -1,0 +1,38 @@
+# docker compose up --build   ->  API http://localhost:8000/docs   UI http://localhost:8501
+# Both services share one named volume for data/ (SQLite DB, checkpoints, uploads,
+# index), so a claim submitted in the UI is visible through the API and vice versa.
+services:
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - claims-data:/app/data
+    command: ["uvicorn", "app.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  ui:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - claims-data:/app/data
+    depends_on:
+      - api
+    command: ["streamlit", "run", "app/ui/streamlit_app.py", "--server.port", "8501", "--server.address", "0.0.0.0",
+              "--server.headless", "true"]
+
+volumes:
+  claims-data:

@@ -1,0 +1,8 @@
+claim_id: demo-071
+policy_id: TX-PAP-003
+state: TX
+claim_type: collision
+loss_date: 2026-02-27
+description: A witness reports the collision was staged by the claimant and a friend to collect insurance money.
+claimed_amount: 7800
+scenario: fraud

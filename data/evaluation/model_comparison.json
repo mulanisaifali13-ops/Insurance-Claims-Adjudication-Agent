@@ -1,0 +1,56 @@
+[
+  {
+    "model": "openai/gpt-oss-120b",
+    "claim_id": "demo-001",
+    "expected": "approve",
+    "actual": "escalate",
+    "valid_citations": false,
+    "latency_s": 5.798,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-120b",
+    "claim_id": "demo-008",
+    "expected": "deny",
+    "actual": "deny",
+    "valid_citations": true,
+    "latency_s": 10.043,
+    "error": null
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "claim_id": "demo-001",
+    "expected": "approve",
+    "actual": "error",
+    "valid_citations": false,
+    "latency_s": 2.091,
+    "error": "BadRequestError: Error code: 400 - {'error': {'message': \"Tool call validation failed: tool call validation failed: parameters for tool ClaimDecision did not match schema: errors: [missing properties: 'rationale']\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '{\"name\": \"ClaimDecision\", \"arguments\": {\\n  \"citations\": [\\n    {\\n      \"document\": \"Texas Personal Auto Policy TX 01-PAP-003\",\\n      \"excerpt\": \"comprehensive and/or collision coverage if evidence exists that the keys were left inside the vehicle, running or not, and the auto was unattended.\",\\n      \"page\": null,\\n      \"section\": \"comprehensive and/or collision coverage if evidence\",\\n      \"source_id\": \"tx_pap_2022\",\\n      \"url\": null\\n    }\\n  ],\\n  \"claim_id\": \"demo-001\",\\n  \"confidence_label\": \"medium\",\\n  \"coverage_findings\": [\\n    {\\n      \"citation_ids\": [\"tx_pap_2022:db471f4ce6355c2a\"],\\n      \"conclusion\": \"Collision coverage likely applies to the claim. The policy excludes collision coverage only if evidence exists that the keys were left inside the vehicle and it was unattended. No such evidence is provided.\",\\n      \"issue\": \"Whether collision coverage applies to damage to the insured vehicle when struck while parked.\"\\n    }\\n  ],\\n  \"evidence_gaps\": [\\n    \"No evidence provided regarding whether the keys were left inside the vehicle.\",\\n    \"No evidence confirming the vehicle was unattended at the time of the collision.\"\\n  ],\\n  \"recommendation\": \"escalate\",\\n  \"required_human_actions\": [\\n    \"Obtain evidence (e.g., witness statements, security footage, or owner testimony) confirming whether the keys were left inside the vehicle and whether the vehicle was unattended at the time of the collision.\"\\n  ],\\n  \"summary\": \"The claim involves collision damage to a parked vehicle. The policy excludes collision coverage only if keys were left inside and the vehicle was unattended. Since the claim lacks evidence on key status and unattended condition, coverage is likely but cannot be confirmed. Escalation is recommended to gather missing evidence.\"\\n}}'}}"
+  },
+  {
+    "model": "openai/gpt-oss-20b",
+    "claim_id": "demo-008",
+    "expected": "deny",
+    "actual": "error",
+    "valid_citations": false,
+    "latency_s": 1.59,
+    "error": "BadRequestError: Error code: 400 - {'error': {'message': \"Tool call validation failed: tool call validation failed: parameters for tool ClaimDecision did not match schema: errors: [missing properties: 'summary']\", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '{\"name\": \"functions.ClaimDecision\", \"arguments\": {\"claim_id\":\"demo-008\",\"confidence_label\":\"medium\",\"rationale\":\"The policy contains a NAMED DRIVER EXCLUSION that specifically states no coverage applies when a person named below is driving. The claim involves an unlisted driver, so the exclusion does not apply. However, the provided excerpts do not include any language confirming that collision coverage is part of the policy. Because collision coverage is a standard component of many auto policies but is not explicitly cited in the evidence, the decision cannot be made with full certainty. The evidence supports that the exclusion does not apply, but the absence of collision coverage language creates an evidence gap that requires further review.\",\"recommendation\":\"escalate\",\"required_human_actions\":[\"Review the full policy text to confirm that collision coverage is included and that no other exclusions apply to the claim.\"],\"coverage_findings\":[{\"issue\":\"NAMED DRIVER EXCLUSION\",\"conclusion\":\"Coverage is not excluded because the driver was not listed in the policy.\",\"citation_ids\":[\"tx_pap_2022:2e7d7f00ae05b9a4\"]}],\"evidence_gaps\":[\"No evidence confirming that collision coverage is included in the policy.\"]}}'}}"
+  },
+  {
+    "model": "qwen/qwen3.8-27b",
+    "claim_id": "demo-001",
+    "expected": "approve",
+    "actual": "escalate",
+    "valid_citations": false,
+    "latency_s": 3.547,
+    "error": null
+  },
+  {
+    "model": "qwen/qwen3.8-27b",
+    "claim_id": "demo-008",
+    "expected": "deny",
+    "actual": "escalate",
+    "valid_citations": true,
+    "latency_s": 32.377,
+    "error": null
+  }
+]

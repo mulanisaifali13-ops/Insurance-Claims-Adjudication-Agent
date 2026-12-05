@@ -1,0 +1,8 @@
+claim_id: demo-011
+policy_id: TX-PAP-003
+state: TX
+claim_type: collision
+loss_date: 2026-02-09
+description: The claim has no police report or repair estimate.
+claimed_amount: 5500
+scenario: missing_evidence

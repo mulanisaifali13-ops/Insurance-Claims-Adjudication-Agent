@@ -1,0 +1,155 @@
+{
+  "production": {
+    "configuration": "production: multi-query rrf 0.3/0.7, contract docs",
+    "queries": "multi",
+    "cases": 52,
+    "recall_at_6": 0.712,
+    "mrr": 0.532,
+    "ndcg_at_6": 0.569,
+    "precision_at_6_excerpt": 0.16,
+    "precision_at_6_qrels": null,
+    "qrels_cases": 0,
+    "qrels_judged_share": null,
+    "latency_ms": 366.8
+  },
+  "production_config": {
+    "mode": "hybrid",
+    "dense_weight": 0.3,
+    "bm25_weight": 0.7,
+    "rerank": false,
+    "doc_types": [
+      "policy",
+      "endorsement",
+      "notice"
+    ],
+    "embedding_model": "BAAI/bge-base-en-v1.5",
+    "top_k": 10,
+    "per_query_k": 6,
+    "chunking": "structure-first-v2"
+  },
+  "configurations": [
+    {
+      "configuration": "dense (bge-base)",
+      "queries": "single",
+      "cases": 52,
+      "recall_at_6": 0.462,
+      "mrr": 0.252,
+      "ndcg_at_6": 0.309,
+      "precision_at_6_excerpt": 0.115,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 52.3
+    },
+    {
+      "configuration": "bm25",
+      "queries": "single",
+      "cases": 52,
+      "recall_at_6": 0.635,
+      "mrr": 0.404,
+      "ndcg_at_6": 0.454,
+      "precision_at_6_excerpt": 0.199,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 0.9
+    },
+    {
+      "configuration": "rrf 0.5/0.5",
+      "queries": "single",
+      "cases": 52,
+      "recall_at_6": 0.635,
+      "mrr": 0.379,
+      "ndcg_at_6": 0.448,
+      "precision_at_6_excerpt": 0.163,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 52.9
+    },
+    {
+      "configuration": "rrf dense 0.7/0.3",
+      "queries": "single",
+      "cases": 52,
+      "recall_at_6": 0.558,
+      "mrr": 0.337,
+      "ndcg_at_6": 0.393,
+      "precision_at_6_excerpt": 0.135,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 52.2
+    },
+    {
+      "configuration": "rrf bm25 0.3/0.7",
+      "queries": "single",
+      "cases": 52,
+      "recall_at_6": 0.596,
+      "mrr": 0.352,
+      "ndcg_at_6": 0.418,
+      "precision_at_6_excerpt": 0.176,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 49.4
+    },
+    {
+      "configuration": "multi-query rrf 0.3/0.7, all doc types",
+      "queries": "multi",
+      "cases": 52,
+      "recall_at_6": 0.712,
+      "mrr": 0.517,
+      "ndcg_at_6": 0.564,
+      "precision_at_6_excerpt": 0.17,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 367.4
+    },
+    {
+      "configuration": "production: multi-query rrf 0.3/0.7, contract docs",
+      "queries": "multi",
+      "cases": 52,
+      "recall_at_6": 0.712,
+      "mrr": 0.532,
+      "ndcg_at_6": 0.569,
+      "precision_at_6_excerpt": 0.16,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 366.8
+    },
+    {
+      "configuration": "rrf bm25 0.3/0.7 + rerank ms-marco-MiniLM-L-6-v2",
+      "queries": "single",
+      "cases": 52,
+      "recall_at_6": 0.673,
+      "mrr": 0.532,
+      "ndcg_at_6": 0.568,
+      "precision_at_6_excerpt": 0.234,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 1312.6
+    },
+    {
+      "configuration": "rrf bm25 0.3/0.7 + rerank ms-marco-MiniLM-L-12-v2",
+      "queries": "single",
+      "cases": 52,
+      "recall_at_6": 0.712,
+      "mrr": 0.554,
+      "ndcg_at_6": 0.583,
+      "precision_at_6_excerpt": 0.244,
+      "precision_at_6_qrels": null,
+      "qrels_cases": 0,
+      "qrels_judged_share": null,
+      "latency_ms": 2550.2
+    }
+  ],
+  "gate": {
+    "metric": "recall_at_6",
+    "threshold": 0.75,
+    "passed": false
+  },
+  "note": "Queries are claim descriptions with production filters. Recall/MRR/nDCG use automatic excerpt-match ground truth; Precision@6 (qrels) uses data/evaluation/retrieval_qrels.json (silver LLM-assisted labels unless marked human)."
+}

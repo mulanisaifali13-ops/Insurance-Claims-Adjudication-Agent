@@ -1,0 +1,52 @@
+batch_id: "WEEK4"
+completed_tasks:
+  - "Add 60 authored demo claims"
+  - "Add retrieval metrics harness"
+  - "Add model role registry"
+  - "Add 60-case benchmark runner"
+  - "Record pilot benchmark result"
+blocked_tasks: []
+files_changed:
+  WEEK4:
+    - file: "app/evaluation/benchmark.py"
+      change_type: "created"
+      description: "Retrieval Recall, Precision, and MRR metrics"
+    - file: "app/llm/model_registry.py"
+      change_type: "created"
+      description: "Separate decision, grader, and judge model roles"
+    - file: "data/demo/claims/claims.json"
+      change_type: "created"
+      description: "60 authored claim scenarios"
+    - file: "scripts/run_week4_benchmark.py"
+      change_type: "created"
+      description: "60-case retrieval and configuration benchmark"
+    - file: "data/evaluation/week4_report.json"
+      change_type: "created"
+      description: "Measured 58-case retrieval pilot report"
+    - file: "data/evaluation/week4_lock.json"
+      change_type: "created"
+      description: "Explicit no-lock state for the below-threshold pilot"
+    - file: "tests/test_week4.py"
+      change_type: "created"
+      description: "Dataset, model registry, and metrics tests"
+traceability:
+  - requirement: "Measurable retrieval configuration"
+    plan_item: "Week 4"
+    task: "WEEK4"
+    files:
+      - "app/evaluation/benchmark.py"
+      - "scripts/run_week4_benchmark.py"
+      - "data/evaluation/week4_report.json"
+    status: "completed"
+protocol_violation: false
+errors: []
+warnings:
+  - "The corrected 58-case pilot measured Recall@6=0.879, Precision@6=0.428, and MRR=0.764 without reranking."
+  - "Precision remains below the 0.80 starting target and the reranker is not timing-validated."
+test_results:
+  WEEK4:
+    command: "python -m pytest -q"
+    passed: 17
+    failed: 0
+    skipped: 0
+    failures: []

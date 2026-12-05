@@ -1,0 +1,8 @@
+claim_id: demo-061
+policy_id: TX-PAP-003
+state: FL
+claim_type: comprehensive
+loss_date: 2026-03-02
+description: Hail damaged the insured vehicle while it was parked in Tampa, Florida.
+claimed_amount: 4100
+scenario: state_regulation

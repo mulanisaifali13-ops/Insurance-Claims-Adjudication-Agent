@@ -1,0 +1,8 @@
+claim_id: demo-063
+policy_id: CA-PAP-001
+state: CA
+claim_type: collision
+loss_date: 2026-01-28
+description: Another driver ran a red light in Sacramento and hit the insured vehicle.
+claimed_amount: 6800
+scenario: state_regulation
